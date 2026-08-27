@@ -50,8 +50,6 @@ The trained model is wrapped in a reusable scikit-learn pipeline and integrated 
 
 ## 🎥 Demo
 
-> _Add a screenshot or GIF of the Streamlit app here, e.g.:_
-> <details>
 <summary>📸 View all screenshots</summary>
 
 ![Home](assets/home.png)
@@ -113,7 +111,7 @@ Fraud / Not Fraud Prediction
 ```text
 fraud-detection-system/
 ├── data/
-│   └── transactions.csv
+│   └── AIML Dataset.csv
 ├── notebooks/
 │   └── fraud_detection_eda_modeling.ipynb
 ├── models/
