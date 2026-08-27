@@ -51,7 +51,14 @@ The trained model is wrapped in a reusable scikit-learn pipeline and integrated 
 ## 🎥 Demo
 
 > _Add a screenshot or GIF of the Streamlit app here, e.g.:_
-> `![App Screenshot](assets/demo.png)`
+> <details>
+<summary>📸 View all screenshots</summary>
+
+![Home](assets/home.png)
+![Valid](assets/Valid_Transaction.png)
+![Fraud Transaction](assets/Fraud_Transaction.png)
+
+</details>
 
 ---
 
